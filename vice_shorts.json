@@ -1,186 +1,58 @@
 {
-  "version": 2,
+  "version": 5,
+  "updatedAt": "2026-12-01",
   "channel": "Vice World Gaming",
+  "languagePolicy": "Official game scenes, language-neutral clips, or verified English creators only",
   "videos": [
-    {
-      "id": "short-001",
-      "title": "Grand Theft Auto VI: An Extended Look — Now Playing",
-      "creator": "Rockstar Games",
-      "youtubeId": "53C6gUqRpK4"
-    },
-    {
-      "id": "short-002",
-      "title": "GTA 6 VS GTA 5 - Car Jacking Comparison",
-      "creator": "Game Forensics",
-      "youtubeId": "mmpeqrhOSmg"
-    },
-    {
-      "id": "short-003",
-      "title": "GTA 6 vs GTA 5: 12 Years of Graphics Evolution 🤯🔥#GTA6 #GTA5 #shorts",
-      "creator": "DAX IS LIVE",
-      "youtubeId": "RmqkfQrqBdg"
-    },
-    {
-      "id": "short-004",
-      "title": "GTA VI - Grand Theft Auto VI Edit | M83 - Midnight City | Edit #shorts",
-      "creator": "Zireael",
-      "youtubeId": "06YQ1cHfIKQ"
-    },
-    {
-      "id": "short-005",
-      "title": "FIRST FIGHT IN GTA 6! 👊🔥 | GTA VI Gameplay #gta #gta6 #gtavi",
-      "creator": "Meda",
-      "youtubeId": "FS1OjabvIvc"
-    },
-    {
-      "id": "short-006",
-      "title": "I Found Chop in GTA 6 Screenshots 💀❤️‍🩹",
-      "creator": "OptiKat Gaming",
-      "youtubeId": "72a3b_QDFUk"
-    },
-    {
-      "id": "short-007",
-      "title": "GTA Gameplay 6 is so REALISTIC #gta6 #gtavi #gaming",
-      "creator": "Bombastic",
-      "youtubeId": "_UckhCj-KMI"
-    },
-    {
-      "id": "short-008",
-      "title": "My First Look At The GTA 6 Map 🤯 #GTA6 #GTAVI",
-      "creator": "Jelly",
-      "youtubeId": "oFmcYEwg3Fs"
-    },
-    {
-      "id": "short-009",
-      "title": "GTA 6 vs GTA 5 vs GTA 4 - Jumping Off Moving Vehicles🎯",
-      "creator": "Heist Heroes",
-      "youtubeId": "I9SglYeIb_Y"
-    },
-    {
-      "id": "short-010",
-      "title": "GTA 6 physics are incredible… until you notice Lucia’s glasses! 😂 #gta6 #gta #rockstargames #shorts",
-      "creator": "izzopk Video Game",
-      "youtubeId": "CIiOzs3_BX4"
-    },
-    {
-      "id": "short-011",
-      "title": "GTA 6 STEALING a Plane is EPIC #gta6 #gaming #gta #gtavi",
-      "creator": "Bombastic",
-      "youtubeId": "ia6zXmUfcS8"
-    },
-    {
-      "id": "short-012",
-      "title": "You Can Buy Groceries In GTA 6 #GTA6 #GTA",
-      "creator": "JoblessGarrett",
-      "youtubeId": "z7Q7UH9aVdU"
-    },
-    {
-      "id": "short-013",
-      "title": "POV NPC got slap in GTA 6... #gta #gta6 #GTAVI #RockstarGames #GTAOnline",
-      "creator": "DonKevs",
-      "youtubeId": "N4nzJwO78NQ"
-    },
-    {
-      "id": "short-014",
-      "title": "Train Physics | GTA 6 Vs GTA 5",
-      "creator": "DEADIX",
-      "youtubeId": "28c7uiYbiuM"
-    },
-    {
-      "id": "short-015",
-      "title": "POV: Lucia's special ability in GTA 6 be like #gta6 #shorts #lucia #gta5",
-      "creator": "Leonida Stunts",
-      "youtubeId": "gJns3DopxnY"
-    },
-    {
-      "id": "short-016",
-      "title": "Lucia street fighting in GTA 6 #gta6 #gtavi #gameplay",
-      "creator": "Shacknews",
-      "youtubeId": "MN-vG-NIcak"
-    },
-    {
-      "id": "short-017",
-      "title": "GTA 6 Trailer vs GTA 5 Comparison",
-      "creator": "Downtown Gaming",
-      "youtubeId": "mpNeFT-vAM8"
-    },
-    {
-      "id": "short-018",
-      "title": "GTA 5 vs GTA 6 – The Ultimate Comparison 🔥",
-      "creator": "Downtown Gaming",
-      "youtubeId": "DZeCd9m-Fnc"
-    },
-    {
-      "id": "short-019",
-      "title": "NEW GTA 6 GAMEPLAY IS CRAZY 😭",
-      "creator": "ShuffleGamer",
-      "youtubeId": "9XW9LVTzlBY"
-    },
-    {
-      "id": "short-020",
-      "title": "GTA 6 Details You Missed #shorts p8",
-      "creator": "Amarjit Singh",
-      "youtubeId": "mv2tjAMjpls"
-    },
-    {
-      "id": "short-021",
-      "title": "6 INSANE Graphical Details In GTA 6 😱 #gtavi",
-      "creator": "Lazy Assassin",
-      "youtubeId": "DSz8B4P4k2Q"
-    },
-    {
-      "id": "short-022",
-      "title": "GTA 6 Crazy Features 🔥",
-      "creator": "TechBurner Shorts",
-      "youtubeId": "hznL1WXuIok"
-    },
-    {
-      "id": "short-023",
-      "title": "GTA 6 Exciting New Features That You Must Know #shorts #gta #gta6 #gaming #gamers",
-      "creator": "Harsh Solanki",
-      "youtubeId": "Taw8oO7Uxpo"
-    },
-    {
-      "id": "short-024",
-      "title": "99% Of People Missed These GTA 6 Details",
-      "creator": "Awesome Genome",
-      "youtubeId": "0rOxIfOjF5c"
-    },
-    {
-      "id": "short-025",
-      "title": "Don't underestimate GTA 6 🔥💀 | Kuldeep Singhaniaa #shorts #gta6",
-      "creator": "Kuldeep Singhania Shorts",
-      "youtubeId": "y_NFD3N8Izo"
-    },
-    {
-      "id": "short-026",
-      "title": "GTA 6: CONFIRMED Features! | That you will see in GTA 6",
-      "creator": "Gaming Generation",
-      "youtubeId": "wjaq9hdihC4"
-    },
-    {
-      "id": "short-027",
-      "title": "5 Tiny GTA 6 Details You Can See in Gameplay #shorts",
-      "creator": "Six Stars Explained",
-      "youtubeId": "TJZxFjUMstQ"
-    },
-    {
-      "id": "short-028",
-      "title": "Top 5 Insane Details in GTA 6",
-      "creator": "GAMERANGE",
-      "youtubeId": "zjyhcIinpJQ"
-    },
-    {
-      "id": "short-029",
-      "title": "3 GTA 6 Features That Will Change Gaming History 😲",
-      "creator": "Awesome Genome",
-      "youtubeId": "aPmqIP7bek0"
-    },
-    {
-      "id": "short-030",
-      "title": "GTA 6 Trailer Is INSANE… Look Closer, Details you missed!",
-      "creator": "Gaming Generation",
-      "youtubeId": "UVmrJ5_Rsxs"
-    }
+    {"id":"short-001","title":"Grand Theft Auto VI: The Festival","creator":"Rockstar Games","youtubeId":"AvBcfBrBl60"},
+    {"id":"short-002","title":"A Night in Vice City","creator":"Rockstar Games","youtubeId":"Rj2Jnbt-5p4"},
+    {"id":"short-003","title":"Grand Theft Auto VI Now Available","creator":"Rockstar Games","youtubeId":"T95WGWkx7P0"},
+    {"id":"short-004","title":"Grand Theft Auto VI: Pre-Load Now","creator":"Rockstar Games","youtubeId":"TIPlpDAsfWo"},
+    {"id":"short-005","title":"Diving Comparison: GTA 6 vs GTA 5 vs GTA 4","creator":"Game Forensics","youtubeId":"45b4sRNWzP4"},
+    {"id":"short-006","title":"Sand Physics: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"BY_4ZI7Mvr8"},
+    {"id":"short-007","title":"Reload Comparison: GTA 6 vs Red Dead Redemption 2","creator":"Game Forensics","youtubeId":"Gvl1NX_E7OQ"},
+    {"id":"short-008","title":"Water Physics: GTA 6 vs Red Dead Redemption 2","creator":"Game Forensics","youtubeId":"QrZkTr-_g6c"},
+    {"id":"short-009","title":"Foliage Physics: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"5Wpen2Z14JY"},
+    {"id":"short-010","title":"Road Rage: GTA 6 vs GTA 5 vs GTA 4","creator":"Game Forensics","youtubeId":"htrUUYQ8Orw"},
+    {"id":"short-011","title":"Physics Comparison: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"ydYTKZVD0Ps"},
+    {"id":"short-012","title":"Car Theft: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"4yBIIK_9uOQ"},
+    {"id":"short-013","title":"Evolution of Physics: GTA 6 vs GTA 4 vs GTA 5","creator":"Game Forensics","youtubeId":"EV6Z6aEHdWM"},
+    {"id":"short-014","title":"Character Comparison: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"_TyiR4ew7to"},
+    {"id":"short-015","title":"Revolver Reload: GTA 6 vs Red Dead Redemption 2","creator":"Game Forensics","youtubeId":"VMfAzZ7LP1M"},
+    {"id":"short-016","title":"Detail Comparison: GTA 6 vs Red Dead Redemption","creator":"Game Forensics","youtubeId":"deEVa2WZ3a8"},
+    {"id":"short-017","title":"Plane Crash: GTA 6 vs GTA 5","creator":"Game Forensics","youtubeId":"mVN8tyvZLLo"},
+    {"id":"short-018","title":"Physics Comparison: GTA 6 vs Red Dead Redemption 2","creator":"Game Forensics","youtubeId":"Y9EYomj3IMY"},
+    {"id":"short-019","title":"This Ball Causes Chaos in GTA 6","creator":"Bombastic","youtubeId":"4c63JG4IlWw"},
+    {"id":"short-020","title":"The Most Disgusting GTA 6 Side Quest","creator":"Bombastic","youtubeId":"9RkflJU5vhg"},
+    {"id":"short-021","title":"These GTA 6 NPCs Tricked Me","creator":"Bombastic","youtubeId":"JfZ8ijhJf0U"},
+    {"id":"short-022","title":"GTA 6's Most Insane NPC","creator":"Bombastic","youtubeId":"VHAbk9k__JQ"},
+    {"id":"short-023","title":"GTA 6 Destruction Physics Are Insane","creator":"Bombastic","youtubeId":"DkFppkQodvQ"},
+    {"id":"short-024","title":"GTA 6 Is Just So Cinematic","creator":"Bombastic","youtubeId":"6meUikoolQU"},
+    {"id":"short-025","title":"GTA 6 Trucks Are Deadly","creator":"Bombastic","youtubeId":"Q02ShK5QJ5Y"},
+    {"id":"short-026","title":"Is This GTA 6 Painting Too Meta?","creator":"Bombastic","youtubeId":"6IHVMtbR07A"},
+    {"id":"short-027","title":"Lucia Stopped Me from Getting a Snack","creator":"Bombastic","youtubeId":"PYQVnRXFjBw"},
+    {"id":"short-028","title":"Kicking NPCs in GTA 6 Is Hilarious","creator":"Bombastic","youtubeId":"yhlMv47Tfpw"},
+    {"id":"short-029","title":"The GTA 6 Polar Bear Is Adorable","creator":"Bombastic","youtubeId":"jnbFUxCcRBE"},
+    {"id":"short-030","title":"Stealing Grandma's Scooter in GTA 6","creator":"Bombastic","youtubeId":"bs_p0thV3ak"},
+    {"id":"short-031","title":"Trying to Buy Lucia a Coffee","creator":"Bombastic","youtubeId":"fwWQ2cd7gn0"},
+    {"id":"short-032","title":"GTA 6 Chapter 1 Ending Is Wild","creator":"Bombastic","youtubeId":"hPifrg4YmNE"},
+    {"id":"short-033","title":"Brian! How Ya Doin?","creator":"DarkViperAU","youtubeId":"KWJSwSrQZK8"},
+    {"id":"short-034","title":"I Kickflipped a Car in GTA 6","creator":"DarkViperAU","youtubeId":"JpktU1hKMv8"},
+    {"id":"short-035","title":"It's a Strategy, I Swear","creator":"DarkViperAU","youtubeId":"O97aD3Vacpk"},
+    {"id":"short-036","title":"It Was Millions to One","creator":"DarkViperAU","youtubeId":"DVyuZbHFCF4"},
+    {"id":"short-037","title":"Can You Speedrun GTA 6?","creator":"DarkViperAU","youtubeId":"x1wyhKIKPvM"},
+    {"id":"short-038","title":"Married Man, By the Way","creator":"DarkViperAU","youtubeId":"xpAiARf4uQg"},
+    {"id":"short-039","title":"Devastating Misclick in GTA 6","creator":"DarkViperAU","youtubeId":"Ux3j5q2PHYk"},
+    {"id":"short-040","title":"He's Losing It","creator":"DarkViperAU","youtubeId":"ppxdUrb12FY"},
+    {"id":"short-041","title":"People Are Ignorant About GTA 6","creator":"DarkViperAU","youtubeId":"zjWjwWtDJdY"},
+    {"id":"short-042","title":"This Was Millions to One","creator":"DarkViperAU","youtubeId":"v3PQ8VTNnJ8"},
+    {"id":"short-043","title":"Let's Do That Differently","creator":"DarkViperAU","youtubeId":"UbFmKcEv9SU"},
+    {"id":"short-044","title":"Did Rockstar Reference DarkViperAU?","creator":"DarkViperAU","youtubeId":"P-EWig-lC2M"},
+    {"id":"short-045","title":"She Wasn't in Witness Protection","creator":"DarkViperAU","youtubeId":"Agts89-L4YY"},
+    {"id":"short-046","title":"Launching GTA 6 for the First Time","creator":"TGG","youtubeId":"mN9L2uJ1uts"},
+    {"id":"short-047","title":"GTA 6 Fight Mechanics","creator":"TGG","youtubeId":"OaQ65OYVPBw"},
+    {"id":"short-048","title":"Attempting to Steal a Jet in GTA 6","creator":"TGG","youtubeId":"G_Hpxfkdpc8"},
+    {"id":"short-049","title":"Dogs Can Ride Jet Skis in GTA 6","creator":"TGG","youtubeId":"cJhCSN6vsGc"},
+    {"id":"short-050","title":"Going to the Gym in GTA 6","creator":"TGG","youtubeId":"aNTZ6AUqtIo"}
   ]
 }
